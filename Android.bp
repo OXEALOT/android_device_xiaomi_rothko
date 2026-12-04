@@ -1,0 +1,52 @@
+//
+// Copyright (C) 2026 nyxianglyph
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+// Stock camera feature tables named *.xml that are not XML; the build would
+// reject them as PRODUCT_COPY_FILES. extract-files.py exposes them as
+// filegroups (see tools/gen-proprietary-files.py), installed here unchecked.
+
+// VNDK v34 libraries a few stock blobs need under their own names, see
+// tools/gen-vndk-v34.py. Their links to each other are renamed already.
+
+
+cc_prebuilt_library_shared {
+    name: "libcrypto-v34",
+    srcs: ["prebuilt/vndk-v34/lib64/libcrypto-v34.so"],
+    compile_multilib: "64",
+    vendor: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+}
+
+
+
+cc_prebuilt_library_shared {
+    name: "libssl-v34",
+    srcs: ["prebuilt/vndk-v34/lib64/libssl-v34.so"],
+    compile_multilib: "64",
+    vendor: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+}
+
+cc_prebuilt_library_shared {
+    name: "libstagefright_bufferqueue_helper-v34",
+    srcs: ["prebuilt/vndk-v34/lib64/libstagefright_bufferqueue_helper-v34.so"],
+    compile_multilib: "64",
+    vendor: true,
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+}
+
