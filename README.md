@@ -18,7 +18,7 @@ It was released in September 2024.
 <tr><td align="right">Memory</td><td>12/16 GB RAM (LPDDR5X)</td></tr>
 <tr><td align="right">Storage</td><td>256/512 GB (UFS 4.0)</td></tr>
 <tr><td align="right">Shipped Android Version</td><td>14, Xiaomi HyperOS</td></tr>
-<tr><td align="right">Battery</td><td>Non-removable 5000 mAh, 67 W wired charging</td></tr>
+<tr><td align="right">Battery</td><td>Non-removable 5000 mAh, 120 W wired charging</td></tr>
 <tr><td align="right">Display</td><td>AMOLED, 6.67 inches, 1220 x 2712 pixels (446 ppi), 144 Hz</td></tr>
 <tr><td align="right">Rear camera</td><td>50 MP wide (OIS), 50 MP telephoto (2x), 12 MP ultra wide-angle</td></tr>
 <tr><td align="right">Front camera</td><td>32 MP</td></tr>
